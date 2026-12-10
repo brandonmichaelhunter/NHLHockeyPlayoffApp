@@ -3,7 +3,7 @@
 NHLHockeyPlayoffApp is a Python-based application that combines:
 
 - a FastAPI web application for NHL playoff scores, schedules, teams, and stats
-- an ETL pipeline that pulls NHL data from public NHL APIs into a local SQLite database
+- an ETL pipeline that pulls NHL data from public NHL APIs into a Postgres database hosted on [Neon.com](https://neon.com)
 
 The project is organized around two main workflows:
 
@@ -17,7 +17,7 @@ The project is organized around two main workflows:
 - Python 3.13+
 - FastAPI + Uvicorn
 - SQLModel + SQLAlchemy
-- SQLite
+- Postgres
 - Jinja2 templates
 - Docker
 - pytest for testing
